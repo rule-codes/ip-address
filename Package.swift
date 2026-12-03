@@ -25,16 +25,20 @@ let package = Package(
         .trait(name: "ISO_9945", description: "Conversions between IP addresses and ISO 9945 socket addresses")
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/ipv4-standard", branch: "main"),
-        .package(url: "https://github.com/rule-codes/ipv6-standard", branch: "main"),
+        .package(url: "https://github.com/rule-codes/ietf-rfc-791", branch: "main", traits: ["Coder"]),
+        .package(url: "https://github.com/rule-codes/ietf-rfc-4291", branch: "main", traits: ["Coder"]),
+        .package(url: "https://github.com/rule-codes/ietf-rfc-5952", branch: "main", traits: ["Coder"]),
+        .package(url: "https://github.com/rule-codes/ietf-rfc-4007", branch: "main"),
         .package(url: "https://github.com/rule-codes/iso-9945", branch: "main"),
     ],
     targets: [
         .target(
             name: "IP Address",
             dependencies: [
-                .product(name: "IPv4 Standard", package: "ipv4-standard"),
-                .product(name: "IPv6 Standard", package: "ipv6-standard"),
+                .product(name: "RFC 791", package: "ietf-rfc-791"),
+                .product(name: "RFC 4291", package: "ietf-rfc-4291"),
+                .product(name: "RFC 5952", package: "ietf-rfc-5952"),
+                .product(name: "RFC 4007", package: "ietf-rfc-4007"),
             ]
         ),
         .target(
