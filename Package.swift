@@ -35,10 +35,10 @@ let package = Package(
         .target(
             name: "IP Address",
             dependencies: [
-                .product(name: "RFC 791", package: "ietf-rfc-791"),
-                .product(name: "RFC 4291", package: "ietf-rfc-4291"),
-                .product(name: "RFC 5952", package: "ietf-rfc-5952"),
-                .product(name: "RFC 4007", package: "ietf-rfc-4007"),
+                .product(name: "IETF RFC 791", package: "ietf-rfc-791"),
+                .product(name: "IETF RFC 4291", package: "ietf-rfc-4291"),
+                .product(name: "IETF RFC 5952", package: "ietf-rfc-5952"),
+                .product(name: "IETF RFC 4007", package: "ietf-rfc-4007"),
             ]
         ),
         .target(
