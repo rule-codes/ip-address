@@ -25,6 +25,7 @@ let package = Package(
         .trait(name: "ISO_9945", description: "Conversions between IP addresses and ISO 9945 socket addresses")
     ],
     dependencies: [
+        .package(url: "https://github.com/rule-codes/internet-protocol", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-791", branch: "main", traits: ["Coder"]),
         .package(url: "https://github.com/rule-codes/ietf-rfc-4291", branch: "main", traits: ["Coder"]),
         .package(url: "https://github.com/rule-codes/ietf-rfc-5952", branch: "main", traits: ["Coder"]),
@@ -35,6 +36,7 @@ let package = Package(
         .target(
             name: "IP Address",
             dependencies: [
+                .product(name: "Internet Protocol", package: "internet-protocol"),
                 .product(name: "IETF RFC 791", package: "ietf-rfc-791"),
                 .product(name: "IETF RFC 4291", package: "ietf-rfc-4291"),
                 .product(name: "IETF RFC 5952", package: "ietf-rfc-5952"),
