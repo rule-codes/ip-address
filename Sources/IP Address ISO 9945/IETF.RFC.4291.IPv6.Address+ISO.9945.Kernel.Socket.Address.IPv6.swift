@@ -7,7 +7,7 @@
 
         /// An ISO 9945 IPv6 socket address for an address and a port.
         public init(
-            _ address: IPv6.Address,
+            _ address: IETF.RFC.`4291`.IPv6.Address,
             // swift-linter:disable:next raw concept
             // REASON: The port as ISO 9945 socket addresses take it, 16 bits, where 0 asks for any free port; the same raw type ISO.`9945`.Kernel.Socket.Address uses.
             port: UInt16 = 0,

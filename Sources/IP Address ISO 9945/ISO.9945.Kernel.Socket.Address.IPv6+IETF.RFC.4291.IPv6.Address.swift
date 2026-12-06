@@ -3,7 +3,7 @@
     public import IP_Address
     public import ISO_9945_Kernel_Socket_Address
 
-    extension IPv6.Address {
+    extension IETF.RFC.`4291`.IPv6.Address {
 
         /// The address that an ISO 9945 IPv6 socket address holds, without its port, flow information and scope.
         public init(_ socket: ISO.`9945`.Kernel.Socket.Address.IPv6) {
