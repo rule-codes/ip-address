@@ -5,7 +5,6 @@
 
     extension ISO.`9945`.Kernel.Socket.Address.IPv6 {
 
-        /// An ISO 9945 IPv6 socket address for an address and a port.
         public init(
             _ address: IETF.RFC.`4291`.IPv6.Address,
             // swift-linter:disable:next raw concept

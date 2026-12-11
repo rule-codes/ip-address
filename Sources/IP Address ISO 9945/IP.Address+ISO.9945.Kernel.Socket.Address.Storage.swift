@@ -5,7 +5,6 @@
 
     extension ISO.`9945`.Kernel.Socket.Address.Storage {
 
-        /// An ISO 9945 socket address for an IPv4 or IPv6 address and a port.
         public init(
             _ address: IP.Address,
             // swift-linter:disable:next raw concept
