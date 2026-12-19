@@ -7,13 +7,11 @@
 
         public init(
             _ address: IP.Address,
-            // swift-linter:disable:next raw concept
-            // REASON: The port as ISO 9945 socket addresses take it, 16 bits, where 0 asks for any free port; the same raw type ISO.`9945`.Kernel.Socket.Address uses.
-            port: UInt16 = 0
+            port: IETF.RFC.`768`.Port = 0
         ) {
             switch address {
             case .v4(let v4):
-                self = ISO.`9945`.Kernel.Socket.Address.IPv4(v4, port: port).storage
+                self = ISO.`9945`.Kernel.Socket.Address.IPv4(address: v4, port: port).storage
 
             case .v6(let v6):
                 self = ISO.`9945`.Kernel.Socket.Address.IPv6(v6, port: port).storage

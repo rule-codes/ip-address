@@ -7,7 +7,7 @@
 
         public init?(_ storage: ISO.`9945`.Kernel.Socket.Address.Storage) {
             if let v4 = storage.ipv4 {
-                self = .v4(IETF.RFC.`791`.IPv4.Address(v4))
+                self = .v4(v4.address)
             } else if let v6 = storage.ipv6 {
                 self = .v6(IETF.RFC.`4291`.IPv6.Address(v6))
             } else {

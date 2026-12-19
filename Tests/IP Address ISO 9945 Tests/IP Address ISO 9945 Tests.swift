@@ -14,16 +14,15 @@
             @Test
             func `IPv4 loopback socket address gives IPv4 loopback`() {
                 let socket = ISO.`9945`.Kernel.Socket.Address.IPv4.loopback(port: 80)
-                #expect(IETF.RFC.`791`.IPv4.Address(socket) == IETF.RFC.`791`.IPv4.Address.loopback)
+                #expect(IP.Address(socket.storage) == .v4(.loopback))
             }
 
             @Test
             func `IPv4 address keeps every octet through a socket address`() {
                 let address = IETF.RFC.`791`.IPv4.Address(rawValue: 0xC000_020A)
-                let socket = ISO.`9945`.Kernel.Socket.Address.IPv4(address, port: 443)
+                let socket = ISO.`9945`.Kernel.Socket.Address.IPv4(address: address, port: 443)
                 #expect(socket.port == 443)
-                #expect(socket == ISO.`9945`.Kernel.Socket.Address.IPv4(address: address.bigEndian, port: 443))
-                #expect(IETF.RFC.`791`.IPv4.Address(socket) == address)
+                #expect(IP.Address(socket.storage) == .v4(address))
             }
         }
 

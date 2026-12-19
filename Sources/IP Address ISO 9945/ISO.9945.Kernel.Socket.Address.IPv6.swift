@@ -7,9 +7,7 @@
 
         public init(
             _ address: IETF.RFC.`4291`.IPv6.Address,
-            // swift-linter:disable:next raw concept
-            // REASON: The port as ISO 9945 socket addresses take it, 16 bits, where 0 asks for any free port; the same raw type ISO.`9945`.Kernel.Socket.Address uses.
-            port: UInt16 = 0,
+            port: IETF.RFC.`768`.Port = 0,
             flowInfo: UInt32 = 0,
             scopeId: UInt32 = 0
         ) {
