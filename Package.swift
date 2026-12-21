@@ -50,7 +50,7 @@ let package = Package(
                 .product(
                     name: "ISO 9945 Kernel Socket Address",
                     package: "iso-9945",
-                    condition: .when(platforms: [.macOS, .iOS, .tvOS, .watchOS, .visionOS, .linux])
+                    condition: .when(platforms: [.macOS, .iOS, .tvOS, .watchOS, .visionOS, .linux], traits: ["ISO_9945"])
                 ),
             ]
         ),
@@ -68,7 +68,7 @@ let package = Package(
                 .product(
                     name: "ISO 9945 Kernel Socket Address",
                     package: "iso-9945",
-                    condition: .when(platforms: [.macOS, .iOS, .tvOS, .watchOS, .visionOS, .linux])
+                    condition: .when(platforms: [.macOS, .iOS, .tvOS, .watchOS, .visionOS, .linux], traits: ["ISO_9945"])
                 ),
             ]
         ),
