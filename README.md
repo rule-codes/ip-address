@@ -10,7 +10,7 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 - `.package(url: "https://github.com/rule-codes/ip-address", branch: "main")`
 - `.product(name: "IP Address", package: "ip-address")`
-- `.product(name: "IP Address ISO 9945", package: "ip-address")`
+- `.product(name: "IP Address ISO 9945", package: "ip-address")`, which needs `traits: ["ISO_9945"]` on the `.package` line
 
 ## Products
 
